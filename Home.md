@@ -10,6 +10,9 @@ https://www.welcart.com/documents/install/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA%E
 ・クレジット決済の一覧
 https://www.welcart.com/documents/manual-2/%E3%82%AF%E3%83%AC%E3%82%B8%E3%83%83%E3%83%88%E6%B1%BA%E6%B8%88%E8%A8%AD%E5%AE%9A
 
+・PAYPAL　- Welcart DOC
+https://www.welcart.com/docs/settlement/PayPal_ec_1.0.0.pdf
+
 
 
 【サーバーコンソール】
