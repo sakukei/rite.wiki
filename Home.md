@@ -13,6 +13,8 @@ https://www.welcart.com/documents/manual-2/%E3%82%AF%E3%83%AC%E3%82%B8%E3%83%83%
 ・PAYPAL　- Welcart DOC
 https://www.welcart.com/docs/settlement/PayPal_ec_1.0.0.pdf
 
+・PAYPAL導入メモ
+https://qiita.com/PayPal_MTS/items/6cc2fc56e26afbb31aa3
 
 
 【サーバーコンソール】
